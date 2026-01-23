@@ -2,11 +2,19 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    
 
 
 }
+
 .navigation{
     background-image: linear-gradient(dodgerblue,rgb(6, 70, 133));
+     position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 99999;
+   
    }
 .navigation > ul{
     display: flex;
